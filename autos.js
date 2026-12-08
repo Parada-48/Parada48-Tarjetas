@@ -28,7 +28,7 @@
 
   MODELOS 3D: models/sedan.glb, coupe.glb y pickup.glb vienen de autitos.obj y los SUV de
   autitos.glb (3ds Max), enderezados y en tamaño real. Cada tarjeta usa el de su carrocería, pintado de
-  su color y con las luces del color de su tarjeta. El SUV Flama Hot (014) tiene su propio
+  su color y con las luces del color de su tarjeta. El SUV Llama del Oeste (014) tiene su propio
   modelo realista (diciembre 2026): carrocería suave, capó y techo negros, llamas, baúl de techo,
   llantas amarillas y patentes KM48. Sus colores vienen en el modelo; "color" sigue pintando "Pintura".
 */
@@ -80,12 +80,12 @@ window.KM48_AUTOS = {
   "011": auto("coupe",  { nombre: "Coupé Noche XL",         numero: "011/120", creador: "Agustina Molina",   color: "#2A2B30", carroceria: "Coupé",  decorado: "Línea roja",      luces: "Ámbar",    techo: "Antena deportiva" }),
   "012": auto("pickup", { nombre: "Pickup Pampa Azul",      numero: "012/120", creador: "Federico Ríos",     color: "#E9EAEC", carroceria: "Pickup", decorado: "Rayas azules",    luces: "Amarilla", techo: "Canasto de techo" }),
   "013": auto("suv",    { nombre: "SUV Ciclón Dorado",      numero: "013/120", creador: "Julieta Peralta",   color: "#2B9ED6", carroceria: "SUV",    decorado: "Raya blanca",     luces: "Verde",    techo: "Canasto de techo" }),
-  "014": auto("suvFlama", { nombre: "SUV Flama Hot",        numero: "014/120", creador: "Carlos Tolosa",     color: "#C8140F", carroceria: "SUV",    decorado: "Decal Acalorado", luces: "Ámbar",    techo: "Porta Equipaje" }),
+  "014": auto("suvFlama", { nombre: "Llama del Oeste",      numero: "014/120", creador: "Carlos Tolosa",     color: "#C8140F", carroceria: "SUV",    decorado: "Decal Acalorado", luces: "Ámbar",    techo: "Porta Equipaje" }),
   "015": auto("pickup", { nombre: "Pickup Acero Extremo",   numero: "015/120", creador: "Florencia Ortiz",   color: "#E07A0C", carroceria: "Pickup", decorado: "Raya blanca",     luces: "Naranja",  techo: "Caja de carga" }),
   "016": auto("sedan",  { nombre: "Sedán Cometa Nocturno",  numero: "016/120", creador: "Matías Aguirre",    color: "#D9DCDF", carroceria: "Sedán",  decorado: "Llama tribal",    luces: "Amarilla", techo: "Alerón de techo" }),
 
   // Tarjeta de prueba anterior (el QR ?auto=025 de las tarjetas de referencia en Figma)
-  "025": auto("suvFlama", { nombre: "SUV Flama Hot",        numero: "25/125",  creador: "Carlos Tolosa",     color: "#C8140F", carroceria: "SUV",    decorado: "Decal Acalorado", luces: "Ámbar",    techo: "Porta Equipaje" })
+  "025": auto("suvFlama", { nombre: "Llama del Oeste",      numero: "25/125",  creador: "Carlos Tolosa",     color: "#C8140F", carroceria: "SUV",    decorado: "Decal Acalorado", luces: "Ámbar",    techo: "Porta Equipaje" })
 };
 
 // Valores que comparten todos los autos (cada auto puede cambiarlos)
