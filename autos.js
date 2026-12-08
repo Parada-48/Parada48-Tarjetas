@@ -29,7 +29,8 @@
   MODELOS 3D: models/sedan.glb, coupe.glb y pickup.glb vienen de autitos.obj y los SUV de
   autitos.glb (3ds Max), enderezados y en tamaño real. Cada tarjeta usa el de su carrocería, pintado de
   su color y con las luces del color de su tarjeta. El SUV Flama Hot (014) tiene su propio
-  modelo con baúl de techo y llamas.
+  modelo realista (diciembre 2026): carrocería suave, capó y techo negros, llamas, baúl de techo,
+  llantas amarillas y patentes KM48. Sus colores vienen en el modelo; "color" sigue pintando "Pintura".
 */
 
 // Modelos por carrocería: archivo, largo real (m), material de los faros y puntos de las etiquetas
@@ -43,7 +44,7 @@ const MODELOS = {
   suv:    { modelo: "models/suv-base.glb", largoReal: 4.4, faros: null,   // en el SUV el material de los faros también pinta las llantas
             puntos: { techo: "-0.40 1.70 0.00", lado: "0.71 1.08 1.06", decorado: "1.04 1.12 0.00", faro: "2.01 0.63 0.72" } },
   suvFlama: { modelo: "models/suv-flama-hot.glb", largoReal: 4.4, faros: null,
-            puntos: { techo: "-0.59 2.10 -0.01", lado: "0.71 1.08 1.06", decorado: "-0.01 0.72 1.01", faro: "2.01 0.63 0.72" } }
+            puntos: { techo: "-0.70 2.06 0.00", lado: "1.62 0.86 0.92", decorado: "0.05 0.76 0.93", faro: "2.18 0.79 0.70" } }
 };
 const LUZ = { Naranja: "#FF8C1A", Amarilla: "#FFD43B", Blanca: "#F4F4F4", Verde: "#8EE04F", "Ámbar": "#FFB300" };
 
