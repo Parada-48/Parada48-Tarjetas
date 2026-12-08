@@ -44,7 +44,7 @@ const MODELOS = {
   suv:    { modelo: "models/suv-base.glb", largoReal: 4.4, faros: null,   // en el SUV el material de los faros también pinta las llantas
             puntos: { techo: "-0.40 1.70 0.00", lado: "0.71 1.08 1.06", decorado: "1.04 1.12 0.00", faro: "2.01 0.63 0.72" } },
   suvFlama: { modelo: "models/suv-flama-hot.glb", largoReal: 4.4, faros: null,
-            puntos: { techo: "-0.70 2.06 0.00", lado: "1.62 0.86 0.92", decorado: "0.05 0.76 0.93", faro: "2.18 0.79 0.70" } }
+            puntos: { techo: "-0.70 2.06 0.00", lado: "1.62 0.86 0.91", decorado: "0.05 0.76 0.93", faro: "2.15 0.875 0.70" } }
 };
 const LUZ = { Naranja: "#FF8C1A", Amarilla: "#FFD43B", Blanca: "#F4F4F4", Verde: "#8EE04F", "Ámbar": "#FFB300" };
 
